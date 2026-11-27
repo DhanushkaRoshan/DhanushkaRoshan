@@ -77,6 +77,14 @@ I build end-to-end web solutions, from database architecture to polished front-e
 
 ---
 
+### Most Used Languages
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DhanushkaRoshan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" />
+</div>
+
+---
+
 ### What I'm Up To
 
 - 🔭 &nbsp;Working on full stack web applications with **Ruby on Rails**
