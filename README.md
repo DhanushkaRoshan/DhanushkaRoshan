@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Dhanushka Roshan 👋
+# Hey, I'm Dhanushka Roshan
 
 **Full Stack Developer** · Building robust web applications with clean, scalable code
 
