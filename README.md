@@ -1,108 +1,84 @@
+
 <div align="center">
 
-# Hey, I'm Dhanushka Roshan
+# Hi, I'm Dhanushka Roshan
 
-**Full Stack Developer** · Building robust web applications with clean, scalable code
+### Software Engineer | Backend & Full-Stack Development
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhanushkamanjularoshan/)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/DhanushkaRoshan)
-[![Email](https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+8+ years of experience building production software, backend services, APIs, and system integrations.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhanushkamanjularoshan/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DhanushkaRoshan)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dmrdhanushka@gmail.com)
+
+📍 Winnipeg, Manitoba, Canada
 
 </div>
 
 ---
 
-### About Me
+## About Me
 
-```yaml
-name: Dhanushka Roshan
-role: Full Stack Developer
-location: Winnipeg, Canada
-focus: Web Development & Backend Engineering
-currently_learning: Always exploring new tools and frameworks
-```
+I'm a Software Engineer with 8+ years of experience developing and supporting production software. My background includes full-stack development, backend engineering, enterprise integrations, and machine learning.
 
-I build end-to-end web solutions, from database architecture to polished front-end experiences. I'm passionate about writing clean and maintainable code, and solving real-world problems through technology.
+Throughout my career, I've worked on large-scale applications, developed backend services and APIs, integrated third-party systems, improved application performance, and supported production environments.
+
+I enjoy solving complex technical problems, designing reliable software, writing maintainable code, and collaborating with other developers. I'm also interested in exploring new technologies, improving software architecture, and building solutions that make a practical difference.
 
 ---
 
-### Tech Stack
+## Tech Stack
 
-<table>
-  <tr>
-    <td align="center" width="110">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ruby/ruby-original.svg" width="40" height="40" alt="Ruby" />
-      <br><strong>Ruby</strong>
-    </td>
-    <td align="center" width="110">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rails/rails-plain-wordmark.svg" width="40" height="40" alt="Rails" />
-      <br><strong>Rails</strong>
-    </td>
-    <td align="center" width="110">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="40" height="40" alt="Java" />
-      <br><strong>Java</strong>
-    </td>
-    <td align="center" width="110">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40" alt="Python" />
-      <br><strong>Python</strong>
-    </td>
-    <td align="center" width="110">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" />
-      <br><strong>JavaScript</strong>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="110">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5" />
-      <br><strong>HTML5</strong>
-    </td>
-    <td align="center" width="110">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3" />
-      <br><strong>CSS3</strong>
-    </td>
-    <td align="center" width="110">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL" />
-      <br><strong>PostgreSQL</strong>
-    </td>
-    <td align="center" width="110">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" height="40" alt="Git" />
-      <br><strong>Git</strong>
-    </td>
-    <td align="center" width="110">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="40" height="40" alt="Linux" />
-      <br><strong>Linux</strong>
-    </td>
-  </tr>
-</table>
+**Languages**
+
+![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Frameworks & Development**
+
+![Rails](https://img.shields.io/badge/Ruby_on_Rails-CC0000?style=flat-square&logo=rubyonrails&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+
+**Cloud, Messaging & DevOps**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+
+**Databases & Tools**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
-### Most Used Languages
+## Currently
+
+- Exploring software architecture and system design.
+- Building and improving backend and full-stack applications.
+- Exploring machine learning and AI-assisted development.
+- Open to software engineering opportunities involving Ruby, Java, Python, and other technologies.
+
+---
+
+## Let's Connect
+
+I'm always happy to connect with fellow developers, discuss interesting projects, and explore new opportunities.
+
+🔗 **LinkedIn:** [linkedin.com/in/dhanushkamanjularoshan](https://www.linkedin.com/in/dhanushkamanjularoshan/)
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DhanushkaRoshan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" />
-</div>
 
----
+*"First, solve the problem. Then, write the code."*
 
-### What I'm Up To
-
-- 🔭 &nbsp;Working on full stack web applications with **Ruby on Rails**
-- 🌱 &nbsp;Deepening my skills in **system design** and **cloud architecture**
-- 👯 &nbsp;Open to collaborating on **interesting projects**
-
----
-
-### Contribution Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DhanushkaRoshan&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FF6E40&area=true&area_color=1A1B27" alt="Contribution Graph" />
-</div>
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=DhanushkaRoshan&style=flat-square&color=58A6FF&label=Profile+Views" alt="Profile Views" />
-  <br><br>
-  <em>"First, solve the problem. Then, write the code." — John Johnson</em>
 </div>
